@@ -1,0 +1,542 @@
+{
+  "_aviso": "Datos INVENTADOS para pruebas, con el mismo formato GeoJSON que devuelve servAIS. No son datos de ENAIRE.",
+  "aero": {
+    "type": "FeatureCollection",
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "EPSG:4326"
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  -3.1,
+                  39.9
+                ],
+                [
+                  -2.9,
+                  39.9
+                ],
+                [
+                  -2.9,
+                  40.1
+                ],
+                [
+                  -3.1,
+                  40.1
+                ],
+                [
+                  -3.1,
+                  39.9
+                ]
+              ],
+              [
+                [
+                  -3.03,
+                  39.97
+                ],
+                [
+                  -2.97,
+                  39.97
+                ],
+                [
+                  -2.97,
+                  40.03
+                ],
+                [
+                  -3.03,
+                  40.03
+                ],
+                [
+                  -3.03,
+                  39.97
+                ]
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "GmlID": "ZGUAS_Aero.1",
+          "identifier": "TEST01",
+          "country": "ESP",
+          "regulationExemption": "No",
+          "type": "REQ_AUTHORIZATION",
+          "name": "ZONA DE PRUEBA 1",
+          "reasons": "AIR_TRAFFIC",
+          "message": "<p>Texto <b>ficticio</b> para pruebas autom&aacute;ticas.</p><p>Desde 45 m de altura,&nbsp;escriba al contacto de prueba.<br>Contacto: coordinacion@ejemplo.invalid</p>",
+          "variant": "COMMON",
+          "otherReasonInfo": "",
+          "restrictionConditions": "",
+          "region": "0",
+          "extendedProperties": "",
+          "issued": "",
+          "validFrom": "",
+          "validTo": "",
+          "provider": "",
+          "description": "",
+          "otherGeoid": "",
+          "technicalLimitation": "",
+          "originator": "",
+          "purpose": "AUTHORIZATION",
+          "intervalBefore": null,
+          "service": "",
+          "contactName": "",
+          "siteURL": "",
+          "email": "coordinacion@ejemplo.invalid",
+          "phone": "",
+          "lower": 45.0,
+          "lowerReference": "AGL",
+          "upper": 120.0,
+          "upperReference": "AGL",
+          "uom": "M",
+          "creationDateTime": "2026-01-01T00:00:00",
+          "updateDateTime": "2026-01-02T00:00:00",
+          "startDateTime": "",
+          "endDateTime": "",
+          "day": "ANY",
+          "startTime": "",
+          "startEvent": "",
+          "endTime": "",
+          "endEvent": "",
+          "name_authority": "",
+          "GFID": "00000000-0000-0000-0000-000000000001",
+          "limitedApplicability": "",
+          "OBJECTID": 1,
+          "SHAPE.STArea__": 0.0,
+          "SHAPE.STLength__": 0.0
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -3.09,
+                40.05
+              ],
+              [
+                -3.05,
+                40.05
+              ],
+              [
+                -3.05,
+                40.09
+              ],
+              [
+                -3.09,
+                40.09
+              ],
+              [
+                -3.09,
+                40.05
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "GmlID": "ZGUAS_Aero.2",
+          "identifier": "TEST02",
+          "country": "ESP",
+          "regulationExemption": "No",
+          "type": "CONDITIONAL",
+          "name": "ZONA DE PRUEBA 2",
+          "reasons": "OTHER",
+          "message": "<p>Texto ficticio: zona de prueba con condiciones desde 90 m.</p>",
+          "variant": "COMMON",
+          "otherReasonInfo": "",
+          "restrictionConditions": "",
+          "region": "0",
+          "extendedProperties": "",
+          "issued": "",
+          "validFrom": "2026-01-01T00:00:00",
+          "validTo": "2099-12-31T23:59:59",
+          "provider": "",
+          "description": "",
+          "otherGeoid": "",
+          "technicalLimitation": "",
+          "originator": "",
+          "purpose": "AUTHORIZATION",
+          "intervalBefore": null,
+          "service": "",
+          "contactName": "",
+          "siteURL": "https://ejemplo.invalid/zona-de-prueba-2",
+          "email": "",
+          "phone": "000000000",
+          "lower": 90.0,
+          "lowerReference": "AGL",
+          "upper": 120.0,
+          "upperReference": "AGL",
+          "uom": "M",
+          "creationDateTime": "2026-01-01T00:00:00",
+          "updateDateTime": "2026-01-02T00:00:00",
+          "startDateTime": "",
+          "endDateTime": "",
+          "day": "ANY",
+          "startTime": "",
+          "startEvent": "",
+          "endTime": "",
+          "endEvent": "",
+          "name_authority": "",
+          "GFID": "00000000-0000-0000-0000-000000000002",
+          "limitedApplicability": "",
+          "OBJECTID": 2,
+          "SHAPE.STArea__": 0.0,
+          "SHAPE.STLength__": 0.0
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -2.5,
+                40.3
+              ],
+              [
+                -2.4,
+                40.3
+              ],
+              [
+                -2.4,
+                40.4
+              ],
+              [
+                -2.5,
+                40.4
+              ],
+              [
+                -2.5,
+                40.3
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "GmlID": "ZGUAS_Aero.3",
+          "identifier": "TEST05",
+          "country": "ESP",
+          "regulationExemption": "No",
+          "type": "PROHIBITED",
+          "name": "ZONA DE PRUEBA 5",
+          "reasons": "OTHER",
+          "message": "<p>Texto ficticio: zona de prueba lejana.</p>",
+          "variant": "COMMON",
+          "otherReasonInfo": "",
+          "restrictionConditions": "",
+          "region": "0",
+          "extendedProperties": "",
+          "issued": "",
+          "validFrom": "",
+          "validTo": "",
+          "provider": "",
+          "description": "",
+          "otherGeoid": "",
+          "technicalLimitation": "",
+          "originator": "",
+          "purpose": "AUTHORIZATION",
+          "intervalBefore": null,
+          "service": "",
+          "contactName": "",
+          "siteURL": "",
+          "email": "",
+          "phone": "",
+          "lower": 0.0,
+          "lowerReference": "AGL",
+          "upper": 120.0,
+          "upperReference": "AGL",
+          "uom": "M",
+          "creationDateTime": "2026-01-01T00:00:00",
+          "updateDateTime": "2026-01-02T00:00:00",
+          "startDateTime": "",
+          "endDateTime": "",
+          "day": "ANY",
+          "startTime": "",
+          "startEvent": "",
+          "endTime": "",
+          "endEvent": "",
+          "name_authority": "",
+          "GFID": "00000000-0000-0000-0000-000000000003",
+          "limitedApplicability": "",
+          "OBJECTID": 3,
+          "SHAPE.STArea__": 0.0,
+          "SHAPE.STLength__": 0.0
+        }
+      }
+    ]
+  },
+  "urbano": {
+    "type": "FeatureCollection",
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "EPSG:4326"
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  -4.5,
+                  39.0
+                ],
+                [
+                  -1.5,
+                  39.0
+                ],
+                [
+                  -1.5,
+                  41.0
+                ],
+                [
+                  -4.5,
+                  41.0
+                ],
+                [
+                  -4.5,
+                  39.0
+                ]
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "GmlID": "ZGUAS_Urbano.6",
+          "identifier": "TEST04",
+          "country": "ESP",
+          "regulationExemption": "No",
+          "type": "REQ_AUTHORIZATION",
+          "name": "ZONA GENERAL DE PRUEBA",
+          "reasons": "OTHER",
+          "message": "<p>Texto ficticio: aviso general de prueba para todo el territorio.</p>",
+          "variant": "COMMON",
+          "otherReasonInfo": "",
+          "restrictionConditions": "",
+          "region": "0",
+          "extendedProperties": "",
+          "issued": "",
+          "validFrom": "",
+          "validTo": "",
+          "provider": "",
+          "description": "",
+          "otherGeoid": "",
+          "technicalLimitation": "",
+          "originator": "",
+          "purpose": "AUTHORIZATION",
+          "intervalBefore": null,
+          "service": "",
+          "contactName": "",
+          "siteURL": "",
+          "email": "",
+          "phone": "",
+          "lower": 0.0,
+          "lowerReference": "AGL",
+          "upper": 120.0,
+          "upperReference": "AGL",
+          "uom": "M",
+          "creationDateTime": "2026-01-01T00:00:00",
+          "updateDateTime": "2026-01-02T00:00:00",
+          "startDateTime": "",
+          "endDateTime": "",
+          "day": "ANY",
+          "startTime": "",
+          "startEvent": "",
+          "endTime": "",
+          "endEvent": "",
+          "name_authority": "",
+          "GFID": "00000000-0000-0000-0000-000000000006",
+          "limitedApplicability": "",
+          "OBJECTID": 6,
+          "SHAPE.STArea__": 0.0,
+          "SHAPE.STLength__": 0.0
+        }
+      }
+    ]
+  },
+  "infraestructuras": {
+    "type": "FeatureCollection",
+    "crs": {
+      "type": "name",
+      "properties": {
+        "name": "EPSG:4326"
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -3.12,
+                40.04
+              ],
+              [
+                -3.04,
+                40.04
+              ],
+              [
+                -3.04,
+                40.12
+              ],
+              [
+                -3.12,
+                40.12
+              ],
+              [
+                -3.12,
+                40.04
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "GmlID": "ZGUAS_Infraestructuras.4",
+          "identifier": "TEST03",
+          "country": "ESP",
+          "regulationExemption": "No",
+          "type": "CONDITIONAL",
+          "name": "ZONA DE PRUEBA 3",
+          "reasons": "OTHER",
+          "message": "<p>Texto ficticio: infraestructura de prueba partida en dos piezas.</p>",
+          "variant": "COMMON",
+          "otherReasonInfo": "",
+          "restrictionConditions": "",
+          "region": "0",
+          "extendedProperties": "",
+          "issued": "",
+          "validFrom": "",
+          "validTo": "",
+          "provider": "",
+          "description": "",
+          "otherGeoid": "",
+          "technicalLimitation": "",
+          "originator": "",
+          "purpose": "AUTHORIZATION",
+          "intervalBefore": null,
+          "service": "",
+          "contactName": "",
+          "siteURL": "",
+          "email": "infraestructura@ejemplo.invalid",
+          "phone": "",
+          "lower": 0.0,
+          "lowerReference": "AGL",
+          "upper": 120.0,
+          "upperReference": "AGL",
+          "uom": "M",
+          "creationDateTime": "2026-01-01T00:00:00",
+          "updateDateTime": "2026-01-02T00:00:00",
+          "startDateTime": "",
+          "endDateTime": "",
+          "day": "ANY",
+          "startTime": "",
+          "startEvent": "",
+          "endTime": "",
+          "endEvent": "",
+          "name_authority": "",
+          "GFID": "00000000-0000-0000-0000-000000000004",
+          "limitedApplicability": "",
+          "OBJECTID": 4,
+          "SHAPE.STArea__": 0.0,
+          "SHAPE.STLength__": 0.0
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -3.08,
+                40.04
+              ],
+              [
+                -3.0,
+                40.04
+              ],
+              [
+                -3.0,
+                40.12
+              ],
+              [
+                -3.08,
+                40.12
+              ],
+              [
+                -3.08,
+                40.04
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "GmlID": "ZGUAS_Infraestructuras.5",
+          "identifier": "TEST03",
+          "country": "ESP",
+          "regulationExemption": "No",
+          "type": "CONDITIONAL",
+          "name": "ZONA DE PRUEBA 3",
+          "reasons": "OTHER",
+          "message": "<p>Texto ficticio: infraestructura de prueba partida en dos piezas.</p>",
+          "variant": "COMMON",
+          "otherReasonInfo": "",
+          "restrictionConditions": "",
+          "region": "0",
+          "extendedProperties": "",
+          "issued": "",
+          "validFrom": "",
+          "validTo": "",
+          "provider": "",
+          "description": "",
+          "otherGeoid": "",
+          "technicalLimitation": "",
+          "originator": "",
+          "purpose": "AUTHORIZATION",
+          "intervalBefore": null,
+          "service": "",
+          "contactName": "",
+          "siteURL": "",
+          "email": "infraestructura@ejemplo.invalid",
+          "phone": "",
+          "lower": 0.0,
+          "lowerReference": "AGL",
+          "upper": 120.0,
+          "upperReference": "AGL",
+          "uom": "M",
+          "creationDateTime": "2026-01-01T00:00:00",
+          "updateDateTime": "2026-01-02T00:00:00",
+          "startDateTime": "",
+          "endDateTime": "",
+          "day": "ANY",
+          "startTime": "",
+          "startEvent": "",
+          "endTime": "",
+          "endEvent": "",
+          "name_authority": "",
+          "GFID": "00000000-0000-0000-0000-000000000005",
+          "limitedApplicability": "",
+          "OBJECTID": 5,
+          "SHAPE.STArea__": 0.0,
+          "SHAPE.STLength__": 0.0
+        }
+      }
+    ]
+  }
+}
