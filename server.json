@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ASamper97/altius-zonas",
+  "title": "ALTIUS · Drone zones in Spain (ENAIRE)",
+  "description": "Drone (UAS) geographic zones in Spain from ENAIRE: what applies at a place or point, official text.",
+  "repository": { "url": "https://github.com/ASamper97/zonas-uas-espana", "source": "github" },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mqhjtgzuwxadeqtidqak.supabase.co/functions/v1/mcp-zonas",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer alz_… — free key (500 calls/month) at https://altius.dronemur.com/desarrolladores/api-zonas/",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
