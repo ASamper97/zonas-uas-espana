@@ -98,15 +98,18 @@ ENAIRE permite el acceso gratuito a su servicio de datos siempre que se cumpla s
 La misma consulta está disponible como **API de ALTIUS**: con caché, claves de acceso y servidor MCP para agentes de IA. → [altius.dronemur.com/desarrolladores/api-zonas](https://altius.dronemur.com/desarrolladores/api-zonas/)
 
 ## Servidor MCP para asistentes de IA
-Para que Claude, ChatGPT, Cursor o tu propio agente respondan «¿puedo volar aquí?» con los datos de ENAIRE, conecta el servidor MCP remoto de ALTIUS (publicado en el [registro oficial de MCP](https://registry.modelcontextprotocol.io) como `io.github.ASamper97/altius-zonas`, definido en [`server.json`](server.json)). Necesita una clave gratuita (500 consultas al mes): [altius.dronemur.com/desarrolladores/api-zonas](https://altius.dronemur.com/desarrolladores/api-zonas/).
+Para que Claude, ChatGPT, Cursor o tu propio agente respondan «¿puedo volar aquí?» con los datos de ENAIRE, conecta el servidor MCP remoto de ALTIUS (publicado en el [registro oficial de MCP](https://registry.modelcontextprotocol.io) como `io.github.ASamper97/altius-zonas`, definido en [`server.json`](server.json)). **No necesita clave**: basta con pegar la dirección `https://altius.dronemur.com/mcp` en tu asistente (hasta 50 consultas por conversación). Con una clave gratuita tienes 500 consultas al mes: [altius.dronemur.com/desarrolladores/api-zonas](https://altius.dronemur.com/desarrolladores/api-zonas/). Guía paso a paso para no programadores: [altius.dronemur.com/desarrolladores](https://altius.dronemur.com/desarrolladores/#asistente).
 
 ```bash
-claude mcp add --transport http altius-zonas https://mqhjtgzuwxadeqtidqak.supabase.co/functions/v1/mcp-zonas   --header "Authorization: Bearer alz_tu_clave"
+claude mcp add --transport http altius-zonas https://altius.dronemur.com/mcp
+
+# Con clave (opcional, 500 consultas al mes):
+claude mcp add --transport http altius-zonas https://altius.dronemur.com/mcp --header "Authorization: Bearer alz_tu_clave"
 ```
 
 Herramientas: `consultar_zonas_lugar` (un municipio, pueblo o calle de España) y `consultar_zonas_coordenadas` (latitud y longitud). Es información orientativa: ninguna respuesta es una autorización de vuelo.
 
-**English:** remote MCP server (streamable HTTP) with ENAIRE's official UAS geographic zones for any place or point in Spain. Free API key required (header `Authorization: Bearer alz_…`). OpenAPI spec of the REST API: [altius.dronemur.com/openapi.json](https://altius.dronemur.com/openapi.json).
+**English:** remote MCP server (streamable HTTP) with ENAIRE's official UAS geographic zones for any place or point in Spain. No key needed: add `https://altius.dronemur.com/mcp` to your assistant (up to 50 queries per conversation). Optional free API key for 500 calls/month (header `Authorization: Bearer alz_…`). OpenAPI spec of the REST API: [altius.dronemur.com/openapi.json](https://altius.dronemur.com/openapi.json).
 
 ## Pruebas
 ```bash
